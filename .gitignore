@@ -22,3 +22,11 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Local credentials and editor backups
+.history/
+.env
+.env.*
+!.env.example
+!.env.sample
+.example.env
